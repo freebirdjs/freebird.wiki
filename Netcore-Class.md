@@ -1,7 +1,3 @@
-[TODOs]
-1. maintain()
-
-# Netcore Class
 The Netcore Class provides methods for network management.  
 
 * Basic Methods
@@ -29,9 +25,11 @@ The Netcore Class provides methods for network management.
 * API for Netcore Implementers
     * Please refer to [How to create your own netcore](https://github.com/freebirdjs/freebird-base/blob/master/docs/NetcoreBuild.md)
 
+[TODOs]
+1. maintain()
+
 ********************************************
 ## Basic Methods
-
 
 <a name="API_getName"></a>
 <br />
