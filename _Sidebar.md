@@ -2,7 +2,7 @@
 
 **1. [Overview]()**  
 
-**2. [[Freebird API | Freebird API]]]**  
+**2. [[Freebird APIs | Freebird APIs]]**  
 
 **3. Base Classes**  
 - [[Netcore | Netcore Class]]
