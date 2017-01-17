@@ -18,7 +18,7 @@ if (nc1)
 
 <br />
 
-| Categories                    | APIs                                                                                                                  |
+| Category                    | Method                                                                                                                  |
 |-------------------------------|-----------------------------------------------------------------------------------------------------------------------|
 | Information Getter            | [getName()](#API_getName), [dump()](#API_dump)                                                                        |
 | Netcore State                 | [isEnabled()](#API_isEnabled), [isJoinable()](#API_isJoinable), [isRegistered()](#API_isRegistered)                   |
