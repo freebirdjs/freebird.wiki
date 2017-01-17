@@ -10,5 +10,5 @@
 **4 >_ [RPC Interface]()**  
 - [[Quick Start | Netcore Class]]
 - [[Message Model | Device Class]]
-- [[Quick Start | Gadget Class]]
-  
+- [[Specification | Specification]]
+
