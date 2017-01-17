@@ -1,10 +1,9 @@
 The Netcore Class provides methods for network management.  
 
 * Basic Methods
-    * [getName()](#API_getName)
+    * [getName()](#API_getName), [dump()](#API_dump)
     * [isEnabled()](#API_isEnabled), [isRegistered()](#API_isRegistered), [isJoinable()](#API_isJoinable)
     * [enable()](#API_enable), [disable()](#API_disable)
-    * [dump()](#API_dump)
 * Network Management
     * [start()](#API_start)
     * [stop()](#API_stop)
