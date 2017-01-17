@@ -5,6 +5,6 @@
 **[3. Base Classes]()**  
 - [[Netcore | Netcore Class]]
 - [[Device | Device Class]]
-- Gadget
+- [[Gadget | Gadget Class]]
   
 **[4. RPC Interface]()**  
