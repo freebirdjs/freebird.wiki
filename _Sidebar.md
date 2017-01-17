@@ -3,6 +3,6 @@
 **[1. Overview]()**  
 **[2. Freebird]()**  
 **[3. Base Classes]()**  
-- Netcore
+- [[Netcore | Netcore Class]]
 - Device
 - Gadget
