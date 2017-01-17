@@ -1,5 +1,19 @@
 The Gadget Class defines a gadget which is a single and small application, such as a temperature sensor, a light switch, and a barometer. This document will show you what methods does a gadget have.  
 
+To get a gadgetregistered to freebird, use `freebird.findById()` or `freebird.findByNet()`.
+
+```js
+var gad1 = freebird.findById('gadget', 32);
+var gad2 = freebird.findByNet('gadget', 'my-netcore-mqtt', '00:0c:29:ff:ed:7c', 'humidity/0');
+
+if (gad1)
+    gad1.disable();
+
+if (gad2)
+    console.log(gad2.get('id'));
+```
+<br />
+
 * Basic Methods
     - [isEnabled()](#API_isEnabled)
     - [isRegistered()](#API_isRegistered)
