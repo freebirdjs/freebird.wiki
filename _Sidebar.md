@@ -6,3 +6,4 @@
 - [[Netcore | Netcore Class]]
 - [[Device | Device Class]]
 - Gadget
+**[4. RPC Interface]()**  
