@@ -1,16 +1,16 @@
 ##[[Home]]
 
-**1 >_ [Overview]()**  
-**2 >_ [[Freebird APIs | Freebird APIs]]**  
-**3 >_ Base Classes**  
+**1 > [Overview]()**  
+**2 > [[Freebird APIs | Freebird APIs]]**  
+**3 > Base Classes**  
 - [[Netcore | Netcore Class]]
 - [[Device | Device Class]]
 - [[Gadget | Gadget Class]]
   
-**4 >_ [RPC Interface]()**  
+**4 > [RPC Interface]()**  
 - [[Quick Start | Netcore Class]]
 - [[Message Model | Device Class]]
 
-**5 >_ Appendix**  
+**5 > Appendix**  
 - [[RPC Specification | RPC Specification]]
 
