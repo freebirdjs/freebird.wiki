@@ -18,8 +18,6 @@ The Netcore Class provides methods for network management.
     * [getBlacklist()](#API_getBlacklist)
     * [clearBlacklist()](#API_clearBlacklist)
     * [isBlacklisted()](#API_isBlacklisted)
-* API for Netcore Implementers
-    * Please refer to [How to create your own netcore](https://github.com/freebirdjs/freebird-base/blob/master/docs/NetcoreBuild.md)
 
 [TODOs]
 1. maintain()
