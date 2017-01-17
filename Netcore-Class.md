@@ -2,28 +2,23 @@
 The Netcore Class provides methods for network management.  
 
 ##APIs
-* Basic Methods
-    * [getName()](#API_getName), [dump()](#API_dump)
-    * [isEnabled()](#API_isEnabled), [isRegistered()](#API_isRegistered), [isJoinable()](#API_isJoinable)
-    * [enable()](#API_enable), [disable()](#API_disable)
-* Network Management
-    * [start()](#API_start)
-    * [stop()](#API_stop)
-    * [reset()](#API_reset)
-    * [permitJoin()](#API_permitJoin)
-    * [remove()](#API_remove)
-    * [ban()](#API_ban)
-    * [unban()](#API_unban)
-    * [ping()](#API_ping)
-    * [getTraffic()](#API_getTraffic)
-    * [resetTraffic()](#API_resetTraffic)
-    * [getBlacklist()](#API_getBlacklist)
-    * [clearBlacklist()](#API_clearBlacklist)
-    * [isBlacklisted()](#API_isBlacklisted)
 
+<br />
+
+| Categories                    | APIs                                                                                                                  |
+|-------------------------------|-----------------------------------------------------------------------------------------------------------------------|
+| Information Getter            | [getName()](#API_getName), [dump()](#API_dump)                                                                        |
+| Netcore State                 | [isEnabled()](#API_isEnabled), [isJoinable()](#API_isJoinable), [isRegistered()](#API_isRegistered)                   |
+| Network Management            | [start()](#API_start), [stop()](#API_stop), [reset()](#API_reset), [enable()](#API_enable), [disable()](#API_disable), [permitJoin()](#API_permitJoin) |
+| Device Management             | [remove()](#API_remove), [ban()](#API_ban), [unban()](#API_unban), [ping()](#API_ping)                                |
+| Blacklist                     | [getBlacklist()](#API_getBlacklist), [clearBlacklist()](#API_clearBlacklist), [isBlacklisted()](#API_isBlacklisted)   |
+| Traffice Records              | [getTraffic()](#API_getTraffic), [resetTraffic()](#API_resetTraffic)                                                  |
+
+<br />
 [TODOs]
 1. maintain()
 
+<br />
 ********************************************
 ## Basic Methods
 
