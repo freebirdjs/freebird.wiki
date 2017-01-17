@@ -1,5 +1,7 @@
+<br />
 The Netcore Class provides methods for network management.  
 
+##APIs
 * Basic Methods
     * [getName()](#API_getName), [dump()](#API_dump)
     * [isEnabled()](#API_isEnabled), [isRegistered()](#API_isRegistered), [isJoinable()](#API_isJoinable)
