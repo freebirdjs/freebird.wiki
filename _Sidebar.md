@@ -1,9 +1,7 @@
 ##[[Home]]
 
 **1 >_ [Overview]()**  
-
 **2 >_ [[Freebird APIs | Freebird APIs]]**  
-
 **3 >_ Base Classes**  
 - [[Netcore | Netcore Class]]
 - [[Device | Device Class]]
