@@ -10,7 +10,6 @@
 **4 >_ [RPC Interface]()**  
 - [[Quick Start | Netcore Class]]
 - [[Message Model | Device Class]]
-- [[Specification | Specification]]
 
 **5 >_ Appendix**  
 - [[RPC Specification | RPC Specification]]
