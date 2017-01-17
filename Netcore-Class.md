@@ -1,5 +1,18 @@
 <br />
-The Netcore Class provides methods for network management.  
+The Netcore Class provides methods for network management. To get a netcore registered to freebird, use `freebird.findById()` or `freebird.findByNet()`.
+
+```js
+var nc1 = freebird.findById('netcore', 'my-netcore-ble');
+var nc2 = freebird.findById('netcore', 'my-netcore-coap');
+
+var nc3 = freebird.findByNet('netcore', 'my-netcore-mqtt');
+var nc4 = freebird.findByNet('netcore', 'my-netcore-zigbee');
+
+if (nc1)
+    nc1.disable();
+```
+
+<br />
 
 ##APIs
 
