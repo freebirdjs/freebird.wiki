@@ -7,7 +7,7 @@
 - [[Device | Device Class]]
 - [[Gadget | Gadget Class]]
   
-**4 > [RPC Interface]()**  
+**4 > RPC Interface**  
 - [[Quick Start | Netcore Class]]
 - [[Message Model | Device Class]]
 
