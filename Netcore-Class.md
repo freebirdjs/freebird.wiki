@@ -31,10 +31,6 @@ if (nc1)
 [TODOs]
 1. maintain()
 
-<br />
-********************************************
-## Basic Methods
-
 <a name="API_getName"></a>
 <br />
 ********************************************
@@ -54,7 +50,6 @@ Get netcore name.
 ```js
 nc.getName();  // 'my_netcore'
 ```
-
 
 <a name="API_isEnabled"></a>
 <br />
@@ -187,10 +182,6 @@ nc.dump();
 }
 */
 ```
-
-********************************************
-## Network Management
-
 <a name="API_start"></a>
 <br />
 ********************************************
