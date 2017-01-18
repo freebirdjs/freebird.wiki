@@ -1,16 +1,35 @@
 <a name="API_Freebird"></a>
 <br />
 ********************************************
-### new Freebird(name, netcores, options)
+### new Freebird(netcores[, options])
+Create a server instance of the `Freebird` class. This document will use `freebird` to denote the server.
 
-[TODO]
+**Arguments:**  
 
+1. `netcores` (_Array_): An array of netcores to register to the freebird server, where each element in the array must be an instance of the `Netcore` class. Currently, there are netcores of **BLE**, **ZigBee**, **CoAP, **MQTT** provided by this project. In addition, you can create your own netcore to work with freebird.  
+2. `options` (_Object_): `options` is an optional configuration. This is reserved for future use.  
+
+**Returns:**  
+
+* (_Object_): freebird  
+
+**Examples:**  
+  
+```js
+var Freebird = require('freebird'),
+    bleCore = require('freebird-netcore-ble')(),
+    mqttCore = require('freebird-netcore-mqtt')(),
+    coapCore = require('freebird-netcore-coap')(),
+    zigbeeCore = require('freebird-netcore-zigbee')();
+
+var freebird = new Freebird([ bleCore, mqttCore, coapCore, zigbeeCore ]);
+```
 
 <a name="API_findById"></a>
 <br />
 ********************************************
 ### .findById(type, id)
-Find a netcore by name, or find a device/gadget by id. If you like to find a device/gadget by address, using `.findByNet()`.  
+Find a netcore by name, or find a device/gadget by id. If you like to find a device/gadget by **address**, please use `.findByNet()`.  
   
 **Arguments:**  
 
@@ -41,7 +60,7 @@ freebird.findById('gadget', 777);   // undefined (gadget not found)
 <br />
 ********************************************
 ### .findByNet(type, ncName[, permAddr[, auxId]])
-Find a netcore, a device, or a gadget by network information.  
+Find a netcore, a device, or a gadget by network parameters.  
 
 * To find a netcore: `findByNet('netcore', ncName)`
 * To find a device: `findByNet('device', ncName, permAddr)`
@@ -51,8 +70,8 @@ Find a netcore, a device, or a gadget by network information.
 
 1. `type` (_String_): Only accepts `'netcore'`, `'device'`, or `'gadget'` to find a netcore, a device, or  a gadget, respectively.  
 2. `ncName` (_String_): Netcore name.  
-3. `permAddr` (_String_): Permanent address of the device which is required when finding for a device or a gadget.  
-4. `auxId` (_String_ | _Number_): Auxiliary id of the gadget which is required when finding for a gadget.  
+3. `permAddr` (_String_): Device permanent address which is required when finding for a device or a gadget.  
+4. `auxId` (_String_ | _Number_): Gadget auxiliary id which is required when finding for a gadget.  
 
 **Returns:**  
 
@@ -86,7 +105,7 @@ This method returns an array of netcores, devices, or gadgets which contains all
 **Arguments:**  
 
 1. `type` (_String_): Only accepts `'netcore'`, `'device'`, or 'gadget'` to find netcores, devices, or gadgets that meet the prediction, respectively.  
-2. `pred` (_Function_): `function (obj) {}`,  the function invoked per iteration in a netcores, devices, or gadget collection.  
+2. `pred` (_Function_): `function (obj) {}`, the function invoked per iteration in a netcores, devices, or gadget collection.  
 
 **Returns:**  
 
@@ -95,17 +114,17 @@ This method returns an array of netcores, devices, or gadgets which contains all
 **Examples:**  
 
 ```js
-// filter for netcores
+// filter for enabled netcores
 freebird.filter('netcore', function (nc) {
     return nc.isEnabled();
 });
 
-// filter for devices
+// filter for enabled devices
 freebird.filter('device', function (dev) {
     return dev.isEnabled();
 });
 
-// filter for gadgets
+// filter for enabled gadgets
 freebird.filter('gadget', function (gad) {
     return gad.isEnabled();
 });
@@ -115,7 +134,7 @@ freebird.filter('gadget', function (gad) {
 <br />
 ********************************************
 ### .addTransport(transp[, callback])
-Add a transportation to freebird for RPC messaging. Please refer to [freebird-transport](https://github.com/freebirdjs/freebird-transport) module for more details.  
+Add a transportation of RPC messaging to freebird. Please refer to [freebird-transport](https://github.com/freebirdjs/freebird-transport) module for more details.  
   
 **Arguments:**  
 
@@ -129,9 +148,9 @@ Add a transportation to freebird for RPC messaging. Please refer to [freebird-tr
 **Examples:**  
   
 ```js
-var freebirdRpc = require('freebird-rpc');
+var fbirdRPC = require('freebird-rpc');
 
-freebird.addTransport(freebirdRpc, function (err) {
+freebird.addTransport(fbirdRPC, function (err) {
     if (err)
         console.log(err);
 });
@@ -196,7 +215,7 @@ Reset the freebird server.
 **Arguments:**  
 
 1. `mode` (_Number_): `0` for a soft reset and `1` for a hard reset.  
-2. `callback` (_Function_): `function (err) {}`. Get called after reset is applied. When freebird restarted, `'ready'` event will be fired.  
+2. `callback` (_Function_): `function (err) {}`. Get called after reset is applied. When freebird restarted, a `'ready'` event will be fired.  
 
 **Returns:**  
 
@@ -245,7 +264,6 @@ freebird.permitJoin(0, function (err, timeLeft) {
         console.log(timeLeft);  // 0
 });
 ```
-
 
 <a name="API_remove"></a>
 <br />
@@ -352,21 +370,27 @@ freebird.ping('mqtt-core', '00:0c:29:ff:ed:7c', function (err, time) {
 <br />
 ********************************************
 ### .maintain([ncName,][callback])
-[TODO] Stop the freebird server.  
+Maintain the machine network. This will re-sync the remote devices and gadgets.  
   
 **Arguments:**  
 
-* _none_
+1. `ncName` (_String_): Optional. If `ncName` is given, only the corresponding sub-network controlled by the netcore will be maintained. If `ncName` is not given, all sub-networks will be maintained.  
+2. `callback` (_Function_): `function (err) {}`. Optional. Get called after maintenannce starts.  
 
 **Returns:**  
 
-* (_Boolean_): `true` if enabled, otherwise `false`.  
+* _none_  
 
 **Examples:**  
   
 ```js
-```
+freebird.maintain('mqtt-core', function (err) {
+    if (!err)
+        console.log('Starts to maintaining the MQTT machine network');
+});
 
+freebird.maintain();    // Maintain all ub-networks
+```
 
 ********************************************
 ## Events
