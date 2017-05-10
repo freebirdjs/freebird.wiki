@@ -1,3 +1,26 @@
+* Constructor
+  - [new Freebird()]()
+* Basic Medthods
+  - [findById()]()
+  - [findByNet()]()
+  - [filter()]()
+  - [addTransport()]()
+* Network Management
+  - [start()]()
+  - [stop()]()
+  - [reset()]()
+  - [permitJoin()]()
+  - [remove()]()
+  - [ban()]()
+  - [unban()]()
+  - [ping()]()
+  - [maintain()]()
+* Remote Device Operation
+  - [Device Class](https://github.com/freebirdjs/freebird-base/wiki/Device-Class)
+* Remote Gadget Operation
+  - [Gadget Class](https://github.com/freebirdjs/freebird-base/wiki/Gadget-Class)
+
+
 <a name="API_Freebird"></a>
 <br />
 ********************************************
