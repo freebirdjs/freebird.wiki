@@ -16,31 +16,11 @@
 
 **Events**
 
-* ['ready']()
-* ['ncEnabled']()
-* ['ncDisabled']()
-* ['ncStarted']()
-* ['ncStopped']()
-* ['ncPermitJoin']()
-* ['devIncoming']()
-* ['devLeaving']()
-* ['devReporting']()
-* ['devNetChanged']()
-* ['devStatusChanged']()
-* ['devPropsChanged']()
-* ['devAttrsChanged']()
-* ['gadIncoming']()
-* ['gadLeaving']()
-* ['gadReporting']()
-* ['gadPanelChanged']()
-* ['gadPropsChanged']()
-* ['gadAttrsChanged']()
-* ['bannedDevIncoming']()
-* ['bannedDevReporting']()
-* ['bannedGadIncoming']()
-* ['bannedGadReporting']()
-* ['error']()
-
+* [System Ready and Error]()
+* [Network Notifications]()
+* [Device Notifications]()
+* [Gadget Notifications]()
+* [Banned Activities]()
 
 **Advanced Topics**
 
