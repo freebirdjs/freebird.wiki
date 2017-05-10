@@ -4,7 +4,7 @@
 **Constructor**
 * [new Freebird()](#API_Freebird) &nbsp;&nbsp; Create a server instance of the Freebird class.
 
-<a name="BasicMethod"></a>
+<a name="BasicMethods"></a>
 **Basic Methods**
 * [findById()](#API_findById) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Find a netcore by name, or find a device/gadget by id.
 * [findByNet()](#API_findByNet) &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Find a netcore, a device, or a gadget by network parameters.
@@ -23,9 +23,11 @@
 * [ping()](#API_ping) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ping a remote device.
 * [maintain()](#API_maintain) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Maintain the machine network.
 
+<a name="RemoteDevice"></a>
 **Remote Device Operation**
 * [Device Class](https://github.com/freebirdjs/freebird-base/wiki/Device-Class)
 
+<a name="RemoteGadget"></a>
 **Remote Gadget Operation**
 * [Gadget Class](https://github.com/freebirdjs/freebird-base/wiki/Gadget-Class)
 
