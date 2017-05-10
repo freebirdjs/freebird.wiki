@@ -49,8 +49,8 @@ Freebird events
 <br />
 ********************************************
 ### Event: 'ready'
-Emitted when freebird is ready
-
+Emitted when freebird is ready.
+  
 **Listener:** `function (msg) {}`
 
 ```js
@@ -64,12 +64,12 @@ freebird.on('ready', function (msg) {
 1. `msg` (_Object_): `{ netcore: 'mqtt-core' }`
 
 
-<a name="EVT_ready"></a>
+<a name="EVT_error"></a>
 <br />
 ********************************************
 ### Event: 'error'
-Emitted when freebird error occurs 
-
+Emitted when freebird error occurs.
+  
 **Listener:** `function (err) {}`
 
 ```js
@@ -83,52 +83,217 @@ freebird.on('error', function (err) {
 1. `err` (_Object_): An error object
 
 
+<a name="EVT_ncEnabled"></a>
+<br />
+********************************************
+### Event: 'ncEnabled'
+Emitted when a netcore is enabled.
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('ncEnabled', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core' }`
+
+
+<a name="EVT_ncDisabled"></a>
+<br />
+********************************************
+### Event: 'ncDisabled'
+Emitted when a netcore is disabled.
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('ncDisabled', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core' }`
+
+
+<a name="EVT_ncStarted"></a>
+<br />
+********************************************
+### Event: 'ncStarted'
+Emitted when a netcore is started.
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('ncStarted', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core' }`
+
+
+<a name="EVT_ncStopped"></a>
+<br />
+********************************************
+### Event: 'ncStopped'
+Emitted when a netcore is stopped.
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('ncStopped', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core' }`
+
+
+<a name="EVT_ncPermitJoin"></a>
+<br />
+********************************************
+### Event: 'ncPermitJoin'
+Emitted when a netcore is now allowing or disallowing devices to join the network, where `timeLeft` is number of seconds left to allow devices to join the network. 
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('ncPermitJoin', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', timeLeft: 60 }`
+
+
+<a name="EVT_devIncoming"></a>
+<br />
+********************************************
+### Event: 'devIncoming'
+Emitted when a new device is incoming. 
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('devIncoming', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, device: device }`
+
+
+<a name="EVT_devLeaving"></a>
+<br />
+********************************************
+### Event: 'devLeaving'
+Emitted when a device is leaving. 
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('devIncoming', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5 }`
 
 
 
-* Event: 'ncEnabled'
-    - Emitted when a netcore is enabled
-    - msg: `{ ncName: 'mqtt-core' }`
+<a name="EVT_devReporting"></a>
+<br />
+********************************************
+### Event: 'devReporting'
+Emitted when a report message of certain attribute(s) on a device is coming. `data` property is partial changes of [devAttrsObj](#devAttrsObj)
+  
+**Listener:** `function (msg) {}`
 
-* Event: 'ncDisabled'
-    - Emitted when a netcore is disabled
-    - msg: `{ ncName: 'mqtt-core' }`
+```js
+freebird.on('devReporting', function (msg) {
+    // ...
+});
+```
 
-* Event: 'ncStarted'
-    - Emitted when a netcore is started
-    - msg: `{ ncName: 'mqtt-core' }`
+**Listener Arguments:**
 
-* Event: 'ncStopped'
-    - Emitted when a netcore is stopped
-    - msg: `{ ncName: 'mqtt-core' }`
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, data: devAttrs }`
 
-* Event: 'ncPermitJoin'
-    - Emitted when a netcore is now allowing or disallowing devices to join the network, where `timeLeft` is number of seconds left to allow devices to join the network. 
-    - msg: `{ ncName: 'mqtt-core', timeLeft: 60 }`
 
-* Event: 'devIncoming'
-    - Emitted when a new device is incoming
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, device: device }`
+<a name="EVT_devNetChanged"></a>
+<br />
+********************************************
+### Event: 'devNetChanged'
+Emitted when network information of a device has changed. `data` property is partial changes of [netInfoObj](#netInfoObj), _data property is the old [netInfoObj](#netInfoObj) value that before changed.
 
-* Event: 'devLeaving'
-    - Emitted when a device is leaving
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5 }`
+**Listener:** `function (msg) {}`
 
-* Event: 'devReporting'
-    - Emitted when a report message of certain attribute(s) on a device is coming. `data` property is partial changes of [devAttrsObj](#devAttrsObj)
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, data: devAttrs }`
+```js
+freebird.on('devNetChanged', function (msg) {
+    // ...
+});
+```
 
-* Event: 'devNetChanged'
-    - Emitted when network information of a device has changed. `data` property is partial changes of [netInfoObj](#netInfoObj), _data property is the old [netInfoObj](#netInfoObj) value that before changed 
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, data: netInfoObj, _data: oldValue }`
+**Listener Arguments:**
 
-* Event: 'devStatusChanged'
-    - Emitted when status of a device has changed. The status can be 'online', 'sleep', 'offline', and 'unknown'.
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, data: 'offline' }`
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, data: netInfoObj, _data: oldValue }`
 
-* Event: 'devPropsChanged'
-    - Emitted when meta-property(ies) of a device has changed. `data` property is partial changes of [devPropsObj](#netInfoObj), _data property is the old [devPropsObj](#netInfoObj) value that before changed 
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, data: delta, _data: oldValue }`
+
+<a name="EVT_devStatusChanged"></a>
+<br />
+********************************************
+### Event: 'devStatusChanged'
+Emitted when status of a device has changed. The status can be 'online', 'sleep', 'offline', and 'unknown'.
+
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('devStatusChanged', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, data: 'offline' }`
+
+
+<a name="EVT_devPropsChanged"></a>
+<br />
+********************************************
+### Event: 'devPropsChanged'
+Emitted when meta-property(ies) of a device has changed. `data` property is partial changes of [devPropsObj](#netInfoObj), _data property is the old [devPropsObj](#netInfoObj) value that before changed.
+
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('devPropsChanged', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, data: delta, _data: oldValue }`
+
+
+
 
 * Event: 'devAttrsChanged'
     - Emitted when attribute(s) on a device has changed. `data` property is partial changes of [devAttrsObj](#devAttrsObj), _data property is the old [devAttrsObj](#devAttrsObj) value that before changed 
