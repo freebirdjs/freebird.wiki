@@ -1,7 +1,4 @@
-</br>
-
-Freebird events
-
+<br />
 
 <a name="System_Notif"></a>
 **System Ready and Error**
