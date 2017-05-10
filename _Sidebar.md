@@ -38,3 +38,6 @@
     - [gadAttrsObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#gadattrsobj-attributes-on-the-remote-gadget)
     - [gadPropsObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#gadpropsobj-user-defined-properties-on-the-server-side-proxy-gadget)
 
+<br />
+  
+<br />
