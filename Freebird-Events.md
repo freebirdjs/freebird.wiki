@@ -238,7 +238,7 @@ freebird.on('devReporting', function (msg) {
 ********************************************
 ### Event: 'devNetChanged'
 Emitted when network information of a device has changed. `data` property is partial changes of [netInfoObj](#netInfoObj), _data property is the old [netInfoObj](#netInfoObj) value that before changed.
-
+  
 **Listener:** `function (msg) {}`
 
 ```js
@@ -257,7 +257,7 @@ freebird.on('devNetChanged', function (msg) {
 ********************************************
 ### Event: 'devStatusChanged'
 Emitted when status of a device has changed. The status can be 'online', 'sleep', 'offline', and 'unknown'.
-
+  
 **Listener:** `function (msg) {}`
 
 ```js
@@ -276,7 +276,7 @@ freebird.on('devStatusChanged', function (msg) {
 ********************************************
 ### Event: 'devPropsChanged'
 Emitted when meta-property(ies) of a device has changed. `data` property is partial changes of [devPropsObj](#netInfoObj), _data property is the old [devPropsObj](#netInfoObj) value that before changed.
-
+  
 **Listener:** `function (msg) {}`
 
 ```js
@@ -290,38 +290,165 @@ freebird.on('devPropsChanged', function (msg) {
 1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, data: delta, _data: oldValue }`
 
 
+<a name="EVT_devAttrsChanged"></a>
+<br />
+********************************************
+### Event: 'devAttrsChanged'
+Emitted when attribute(s) on a device has changed. `data` property is partial changes of [devAttrsObj](#devAttrsObj), _data property is the old [devAttrsObj](#devAttrsObj) value that before changed.
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('devAttrsChanged', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, data: delta, _data: oldValue }`
 
 
-* Event: 'devAttrsChanged'
-    - Emitted when attribute(s) on a device has changed. `data` property is partial changes of [devAttrsObj](#devAttrsObj), _data property is the old [devAttrsObj](#devAttrsObj) value that before changed 
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', id: 5, data: delta, _data: oldValue }`
+<a name="EVT_gadIncoming"></a>
+<br />
+********************************************
+### Event: 'gadIncoming'
+Emitted when a new gadget is incoming.
+  
+**Listener:** `function (msg) {}`
 
-* Event: 'gadIncoming'
-    - Emitted when a new gadget is incoming
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5, gadget: gadget }`
+```js
+freebird.on('gadIncoming', function (msg) {
+    // ...
+});
+```
 
-* Event: 'gadLeaving'
-    - Emitted when a gadget is leaving
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5 }`
+**Listener Arguments:**
 
-* Event: 'gadReporting'
-    - Emitted when a report message of certain attribute(s) on a gadget is coming. `data` property is partial changes of [gadAttrsObj](#gadAttrsObj)
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5, data: delta }`
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5, gadget: gadget }`
 
-* Event: 'gadPanelChanged'
-    - Emitted when panel information of a gadget has changed. `data` property is partial changes of [panelInfoObj](#panelInfoObj), _data property is the old [panelInfoObj](#panelInfoObj) value that before changed 
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5, data: delta, _delta: oldVal }`
 
-* Event: 'gadPropsChanged'
-    - Emitted when meta-property(ies) of a gadget has changed. `data` property is partial changes of [gadPropsObj](#gadPropsObj), _data property is the old [gadPropsObj](#gadPropsObj) value that before changed 
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5, data: delta, _delta: oldVal }`
+<a name="EVT_gadLeaving"></a>
+<br />
+********************************************
+### Event: 'gadLeaving'
+Emitted when a gadget is leaving.
 
-* Event: 'gadAttrsChanged'
-    - Emitted when attribue(s) on a gadget has changed. `data` property is partial changes of [gadAttrsObj](#gadAttrsObj), _data property is the old [gadAttrsObj](#gadAttrsObj) value that before changed 
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5, data: delta }`
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('gadLeaving', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5 }`
+
+
+<a name="EVT_gadReporting"></a>
+<br />
+********************************************
+### Event: 'gadReporting'
+Emitted when a report message of certain attribute(s) on a gadget is coming. `data` property is partial changes of [gadAttrsObj](#gadAttrsObj).
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('gadReporting', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5, data: delta }`
+
+
+<a name="EVT_gadPanelChanged"></a>
+<br />
+********************************************
+### Event: 'gadPanelChanged'
+Emitted when panel information of a gadget has changed. `data` property is partial changes of [panelInfoObj](#panelInfoObj), _data property is the old [panelInfoObj](#panelInfoObj) value that before changed.
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('gadPanelChanged', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5, data: delta, _delta: oldVal }`
+
+
+<a name="EVT_gadPropsChanged"></a>
+<br />
+********************************************
+### Event: 'gadPropsChanged'
+Emitted when meta-property(ies) of a gadget has changed. `data` property is partial changes of [gadPropsObj](#gadPropsObj), _data property is the old [gadPropsObj](#gadPropsObj) value that before changed.
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('gadPropsChanged', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5, data: delta, _delta: oldVal }`
+
+
+<a name="EVT_gadAttrsChanged"></a>
+<br />
+********************************************
+### Event: 'gadAttrsChanged'
+Emitted when attribue(s) on a gadget has changed. `data` property is partial changes of [gadAttrsObj](#gadAttrsObj), _data property is the old [gadAttrsObj](#gadAttrsObj) value that before changed.
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('gadAttrsChanged', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5, data: delta }`
+
+
+<a name="EVT_bannedDevIncoming"></a>
+<br />
+********************************************
+### Event: 'bannedDevIncoming'
+Emitted when a banned device is trying to join the network.
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('bannedDevIncoming', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5, data: delta }`
+
+
+
+
+ 
+
 
 * Event: 'bannedDevIncoming'
-    - Emitted when a banned device is trying to join the network
+    - 
     - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c' }`
 
 * Event: 'bannedDevReporting'
@@ -336,4 +463,7 @@ freebird.on('devPropsChanged', function (msg) {
     - Emitted when a banned gadget is trying to report its attributes
     - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0' }`
 
-</br>
+<br />
+  
+<br />
+
