@@ -9,9 +9,9 @@
 **APIs & Events**
 
 - APIs
-  * [Constructor](https://github.com/freebirdjs/freebird/wiki/Freebird-APIs)
-  * [Basic Methods](https://github.com/freebirdjs/freebird/wiki/Freebird-APIs)
-  * [Network Management](https://github.com/freebirdjs/freebird/wiki/Freebird-APIs)
+  * [Constructor](https://github.com/freebirdjs/freebird/wiki/Freebird-APIs#Constructor)
+  * [Basic Methods](https://github.com/freebirdjs/freebird/wiki/Freebird-APIs#BasicMethods)
+  * [Network Management](https://github.com/freebirdjs/freebird/wiki/Freebird-APIs#NetworkMgmt)
   * [Remote Device Operation](https://github.com/freebirdjs/freebird-base/wiki/Device-Class)
   * [Remote Gadget Operation](https://github.com/freebirdjs/freebird-base/wiki/Gadget-Class)
 - Events
