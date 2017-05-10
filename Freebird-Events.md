@@ -3,44 +3,44 @@
 Freebird events
 
 
-<a name="Constructor"></a>
+<a name="System_Notif"></a>
 **System Ready and Error**
-* ['ready'](#API_Freebird) &nbsp;&nbsp; Create a server instance of the Freebird class.
-* ['error'](#API_Freebird) &nbsp;&nbsp; Create a server instance of the Freebird class.
+* ['ready'](#EVT_ready) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when freebird is ready.
+* ['error'](#EVT_error) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when error occurs.
 
-<a name="BasicMethods"></a>
+<a name="Network_Notif"></a>
 **Network Notifications**
-* ['ncEnabled'](#API_findById) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Find a netcore by name, or find a device/gadget by id.
-* ['ncDisabled'](#API_findByNet) &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Find a netcore, a device, or a gadget by network parameters.
-* ['ncStarted'](#API_filter) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Returns an array of netcores, devices, or gadgets you finding for.
-* ['ncStopped'](#API_addTransport) &nbsp;&nbsp; Add a transportation of RPC messaging to freebird.
-* ['ncPermitJoin'](#API_addTransport) &nbsp;&nbsp; Add a transportation of RPC messaging to freebird.
+* ['ncEnabled'](#EVT_ncEnabled) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a netcore is enabled.
+* ['ncDisabled'](#EVT_ncDisabled) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a netcore is disabled.
+* ['ncStarted'](#EVT_ncStarted) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a netcore is started.
+* ['ncStopped'](#EVT_ncStopped) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a netcore is stopped.
+* ['ncPermitJoin'](#EVT_ncPermitJoin) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a netcore is (dis)allowing devices to join the network.
 
-<a name="NetworkMgmt"></a>
+<a name="Device_Notif"></a>
 **Device Notifications**
-* ['devIncoming'](#API_start) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Start the freebird server.
-* ['devLeaving'](#API_stop) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Stop the freebird server.
-* ['devReporting'](#API_reset) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Reset the freebird server.
-* ['devNetChanged'](#API_permitJoin) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Let the freebird allow devices to join the network.
-* ['devStatusChanged'](#API_remove) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Remove a remote device from the network.
-* ['devPropsChanged'](#API_ban) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ban a device from the network.
-* ['devAttrsChanged'](#API_unban) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Unban a device.
+* ['devIncoming'](#EVT_devIncoming) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a new device is incoming.
+* ['devLeaving'](#EVT_devLeaving) &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a device is leaving.
+* ['devReporting'](#EVT_devReporting) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a report message of device attribute(s) is coming. 
+* ['devNetChanged'](#EVT_devNetChanged) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when network information of a device has changed. 
+* ['devStatusChanged'](#EVT_devStatusChanged) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when status of a device has changed. 
+* ['devPropsChanged'](#EVT_devPropsChanged) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when meta-property(ies) of a device has changed. 
+* ['devAttrsChanged'](#EVT_devAttrsChanged) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when attribute(s) on a device has changed.
 
-<a name="RemoteDevice"></a>
+<a name="Gadget_Notif"></a>
 **Gadget Notifications**
-* ['gadIncoming'](#API_start) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Start the freebird server.
-* ['gadLeaving'](#API_stop) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Stop the freebird server.
-* ['gadReporting'](#API_reset) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Reset the freebird server.
-* ['gadPanelChanged'](#API_permitJoin) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Let the freebird allow devices to join the network.
-* ['gadPropsChanged'](#API_remove) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Remove a remote device from the network.
-* ['gadAttrsChanged'](#API_ban) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ban a device from the network.
+* ['gadIncoming'](#EVT_gadIncoming) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a new gadget is incoming.
+* ['gadLeaving'](#EVT_gadLeaving) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a gadget is leaving.
+* ['gadReporting'](#EVT_gadReporting) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a report message of gadget attribute(s) is coming. 
+* ['gadPanelChanged'](#EVT_pgadPanelChanged) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when panel information of a gadget has changed. 
+* ['gadPropsChanged'](#EVT_gadPropsChanged) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when meta-property(ies) of a gadget has changed. 
+* ['gadAttrsChanged'](#EVT_gadAttrsChanged) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when attribue(s) on a gadget has changed. 
 
 <a name="Banned_Activities"></a>
 **Banned Activities**
-* ['bannedDevIncoming'](#API_start) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Start the freebird server.
-* ['bannedDevReporting'](#API_stop) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Stop the freebird server.
-* ['bannedGadIncoming'](#API_reset) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Reset the freebird server.
-* ['bannedGadReporting'](#API_permitJoin) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Let the freebird allow devices to join the network.
+* ['bannedDevIncoming'](#EVT_bannedDevIncoming) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a banned device is trying to join the network.
+* ['bannedDevReporting'](#EVT_bannedDevReporting) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a banned device is trying to report its attributes.
+* ['bannedGadIncoming'](#EVT_bannedGadIncoming) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a banned gadget is trying to join the network.
+* ['bannedGadReporting'](#EVT_bannedGadReporting) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a banned gadget is trying to report its attributes.
 
 </br>
 
