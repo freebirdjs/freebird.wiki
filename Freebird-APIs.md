@@ -1,58 +1,36 @@
 
 This is the API document for freebird 
 
-## Netcore APIs
+## Freebird APIs
   
+### Network Management
 
 | API                                     | Description                                                                               |
 |-----------------------------------------|-------------------------------------------------------------------------------------------|
-| **Constructor**                         | -                                                                                         |
-| [new Freebird()](#API_getName)          | Get netcore name.                                                                         |
-| **Basic Medthods**                      | -                                                                                         |
-| [findById()](#API_isEnabled)            | To see if the netcore is enabled.                                                         |
-| [findByNet()](#API_isRegistered)        | To see if the netcore has been registered to freebird.                                    |
-| [filter()](#API_isJoinable)             | To see if the netcore is currently allowing devices to join the network.                  |
-| [addTransport()](#API_enable)           | Enable netcore. Transportation is active when netcore is enabled.                         |
-| **Network Management**                  | -                                                                                         |
-| [start()](#API_start)                   | Start the netcore.                                                                        |
-| [stop()](#API_stop)                     | Stop the netcore.                                                                         |
-| [reset()](#API_reset)                   | Reset the network controller.                                                             |
-| [permitJoin()](#API_permitJoin)         | Let the netcore allow devices to join its network.                                        |
+| [new Freebird()](#API_getName)          | Create a server instance of the Freebird class.                                           |
+| [findById()](#API_isEnabled)            | Find a netcore by name, or find a device/gadget by id.                                    |
+| [findByNet()](#API_isRegistered)        | Find a netcore, a device, or a gadget by network parameters.                              |
+| [filter()](#API_isJoinable)             | This method returns an array of netcores, devices, or gadgets you finding for.            |
+| [addTransport()](#API_enable)           | Add a transportation of RPC messaging to freebird.                                        |
+| [start()](#API_start)                   | Start the freebird server.                                                                |
+| [stop()](#API_stop)                     | Stop the freebird server.                                                                 |
+| [reset()](#API_reset)                   | Reset the freebird server.                                                                |
+| [permitJoin()](#API_permitJoin)         | Let the freebird allow devices to join the network.                                       |
 | [remove()](#API_remove)                 | Remove a remote device from the network.                                                  |
 | [ban()](#API_ban)                       | Ban a device from the network.                                                            |
 | [unban()](#API_unban)                   | Unban a device.                                                                           |
 | [ping()](#API_ping)                     | Ping a remote device.                                                                     |
-| [maintain()](#API_maintain)             | Maintain all remote devices of the netcore.                                               |
-| **Remote Device Operation**             | -                                                                                         |
-| [Device Class](#API_resetTraffic)       | Reset the traffic record.                                                                 |
-| **Remote Gadget Operation**             | -                                                                                         |
-| [Gadget Class()](#API_getBlacklist)     | Get the blacklist of banned devices. This method returns an array of permanent addresses. |
+| [maintain()](#API_maintain)             | Maintain the machine network.                                                             |
+
+### Remote Device and Gadget Operations
+
+| API                                     | Description                                                                               |
+|-----------------------------------------|-------------------------------------------------------------------------------------------|
+| [Device Class](https://github.com/freebirdjs/freebird-base/wiki/Device-Class)     | Remote device operation.                                                                  |
+| [Gadget Class](https://github.com/freebirdjs/freebird-base/wiki/Gadget-Class)     | Remote gadget operation.                                                                  |
   
 </br>
 
-
-
-* Constructor
-  - [new Freebird()]()
-* Basic Medthods
-  - [findById()]()
-  - [findByNet()]()
-  - [filter()]()
-  - [addTransport()]()
-* Network Management
-  - [start()]()
-  - [stop()]()
-  - [reset()]()
-  - [permitJoin()]()
-  - [remove()]()
-  - [ban()]()
-  - [unban()]()
-  - [ping()]()
-  - [maintain()]()
-* Remote Device Operation
-  - [Device Class](https://github.com/freebirdjs/freebird-base/wiki/Device-Class)
-* Remote Gadget Operation
-  - [Gadget Class](https://github.com/freebirdjs/freebird-base/wiki/Gadget-Class)
 
 
 <a name="API_Freebird"></a>
@@ -448,50 +426,3 @@ freebird.maintain('mqtt-core', function (err) {
 
 freebird.maintain();    // Maintain all ub-networks
 ```
-
-********************************************
-## Events
-
-* Event: 'error'
-    - data: `{}`
-
-* Event: 'netReady'
-    - data: `{ netcore: 'xxx' }`
-
-* Event: 'permitJoin'
-    - data: `{ netcore: 'xxx', timeLeft: 180 }`
-
-* Event: 'started'
-    - data: `{ netcore: 'xxx' }`
-
-* Event: 'stopped'
-    - data: `{ netcore: 'xxx' }`
-
-* Event: 'enabled'
-    - data: `{ netcore: 'xxx' }`
-
-* Event: 'disabled'
-    - data: `{ netcore: 'xxx' }`
-
-* Event: 'netChanged'
-    - data: `{ netcore: 'xxx', dev: 3, data: delta }`
-    - data: `{ netcore: 'xxx', gad: 7, data: delta }`
-
-
-'netChanged',
-'statusChanged',
-'devPropsChanged',
-'devAttrsChanged',
-'panelChanged',
-'gadPropsChanged',
-'gadAttrsChanged',
-'devIncoming',
-'devLeaving',
-'devReporting',
-'bannedDevIncoming',
-'bannedDevReporting',
-'gadIncoming',
-'gadLeaving',
-'gadReporting',
-'bannedGadIncoming',
-'bannedGadReporting'
