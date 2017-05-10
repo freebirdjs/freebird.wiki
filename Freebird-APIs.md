@@ -1,3 +1,37 @@
+
+This is the API document for freebird 
+
+## Netcore APIs
+  
+
+| API                                     | Description                                                                               |
+|-----------------------------------------|-------------------------------------------------------------------------------------------|
+| **Constructor**                         | -                                                                                         |
+| [new Freebird()](#API_getName)          | Get netcore name.                                                                         |
+| **Basic Medthods**                      | -                                                                                         |
+| [findById()](#API_isEnabled)            | To see if the netcore is enabled.                                                         |
+| [findByNet()](#API_isRegistered)        | To see if the netcore has been registered to freebird.                                    |
+| [filter()](#API_isJoinable)             | To see if the netcore is currently allowing devices to join the network.                  |
+| [addTransport()](#API_enable)           | Enable netcore. Transportation is active when netcore is enabled.                         |
+| **Network Management**                  | -                                                                                         |
+| [start()](#API_start)                   | Start the netcore.                                                                        |
+| [stop()](#API_stop)                     | Stop the netcore.                                                                         |
+| [reset()](#API_reset)                   | Reset the network controller.                                                             |
+| [permitJoin()](#API_permitJoin)         | Let the netcore allow devices to join its network.                                        |
+| [remove()](#API_remove)                 | Remove a remote device from the network.                                                  |
+| [ban()](#API_ban)                       | Ban a device from the network.                                                            |
+| [unban()](#API_unban)                   | Unban a device.                                                                           |
+| [ping()](#API_ping)                     | Ping a remote device.                                                                     |
+| [maintain()](#API_maintain)             | Maintain all remote devices of the netcore.                                               |
+| **Remote Device Operation**             | -                                                                                         |
+| [Device Class](#API_resetTraffic)       | Reset the traffic record.                                                                 |
+| **Remote Gadget Operation**             | -                                                                                         |
+| [Gadget Class()](#API_getBlacklist)     | Get the blacklist of banned devices. This method returns an array of permanent addresses. |
+  
+</br>
+
+
+
 * Constructor
   - [new Freebird()]()
 * Basic Medthods
