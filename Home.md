@@ -1,9 +1,9 @@
 Welcome to the freebird wiki!
 
 <a name="Overiew"></a>
-## 1. Overview
+## Overview
 
-<br / >
+<br />
 
 ### What is freebird?
 
@@ -13,15 +13,15 @@ Welcome to the freebird wiki!
 * **Device** is a wired/wireless machine in the network. For example, a zigbee end-device, a BLE peripheral, a MQTT client, or a CoAP server(LWM2M client).
 * **Gadget** represents something specific and functional in our life. For example, a temperature sensor, a light switch, or a barometer.
   
-<br / >
+<br />
 
-<a name="Installation"></a>
+<a name="Features"></a>
 ### Features
 
 * dddd
 * ddd
   
-<br / >
+<br />
 
 <a name="Installation"></a>
 ### Installation
