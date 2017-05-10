@@ -1,4 +1,7 @@
-<br />
+</br>
+
+Freebird events
+
 
 <a name="System_Notif"></a>
 **System Ready and Error**
@@ -11,7 +14,7 @@
 * ['ncDisabled'](#EVT_ncDisabled) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a netcore is disabled.
 * ['ncStarted'](#EVT_ncStarted) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a netcore is started.
 * ['ncStopped'](#EVT_ncStopped) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a netcore is stopped.
-* ['ncPermitJoin'](#EVT_ncPermitJoin) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a netcore is (dis)allowing devices joining.
+* ['ncPermitJoin'](#EVT_ncPermitJoin) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a netcore is (dis)allowing devices to join the network.
 
 <a name="Device_Notif"></a>
 **Device Notifications**
@@ -42,17 +45,46 @@
 </br>
 
 
-## Events
+<a name="EVT_ready"></a>
+<br />
+********************************************
+### Event: 'ready'
+Emitted when freebird is ready
 
-Event Listener: `function (msg) { ... }`
+**Listener:** `function (msg) {}`
 
-* Event: 'error'
-    - Emitted when freebird occurs error
-    - msg: `error object`
+```js
+freebird.on('ready', function (msg) {
+    // ...
+});
+```
 
-* Event: 'ready'
-    - Emitted when freebird is ready
-    - msg: `{ netcore: 'mqtt-core' }`
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ netcore: 'mqtt-core' }`
+
+
+<a name="EVT_ready"></a>
+<br />
+********************************************
+### Event: 'error'
+Emitted when freebird error occurs 
+
+**Listener:** `function (err) {}`
+
+```js
+freebird.on('error', function (err) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `err` (_Object_): An error object
+
+
+
+
 
 * Event: 'ncEnabled'
     - Emitted when a netcore is enabled
