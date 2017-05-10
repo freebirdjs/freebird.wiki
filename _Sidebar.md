@@ -9,17 +9,17 @@
 **APIs & Events**
 
 - APIs
-  * [Constructor]()
-  * [Basic Methods]()
-  * [Network Management]()
+  * [Constructor](https://github.com/freebirdjs/freebird/wiki/Freebird-APIs)
+  * [Basic Methods](https://github.com/freebirdjs/freebird/wiki/Freebird-APIs)
+  * [Network Management](https://github.com/freebirdjs/freebird/wiki/Freebird-APIs)
   * [Remote Device Operation](https://github.com/freebirdjs/freebird-base/wiki/Device-Class)
   * [Remote Gadget Operation](https://github.com/freebirdjs/freebird-base/wiki/Gadget-Class)
 - Events
-  * [System Ready and Error]()
-  * [Network Notifications]()
-  * [Device Notifications]()
-  * [Gadget Notifications]()
-  * [Banned Activities]()
+  * [System Ready and Error](https://github.com/freebirdjs/freebird/wiki/Freebird-Events)
+  * [Network Notifications](https://github.com/freebirdjs/freebird/wiki/Freebird-Events)
+  * [Device Notifications](https://github.com/freebirdjs/freebird/wiki/Freebird-Events)
+  * [Gadget Notifications](https://github.com/freebirdjs/freebird/wiki/Freebird-Events)
+  * [Banned Activities](https://github.com/freebirdjs/freebird/wiki/Freebird-Events)
 
 **Advanced Topics**
 
