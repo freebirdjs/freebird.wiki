@@ -1,35 +1,32 @@
-
-This is the API document for freebird 
-
- 
-### Network Management
-
-| API                                     | Description                                                                               |
-|-----------------------------------------|-------------------------------------------------------------------------------------------|
-| [new Freebird()](#API_getName)          | Create a server instance of the Freebird class.                                           |
-| [findById()](#API_isEnabled)            | Find a netcore by name, or find a device/gadget by id.                                    |
-| [findByNet()](#API_isRegistered)        | Find a netcore, a device, or a gadget by network parameters.                              |
-| [filter()](#API_isJoinable)             | Returns an array of netcores, devices, or gadgets you finding for.            |
-| [addTransport()](#API_enable)           | Add a transportation of RPC messaging to freebird.                                        |
-| [start()](#API_start)                   | Start the freebird server.                                                                |
-| [stop()](#API_stop)                     | Stop the freebird server.                                                                 |
-| [reset()](#API_reset)                   | Reset the freebird server.                                                                |
-| [permitJoin()](#API_permitJoin)         | Let the freebird allow devices to join the network.                                       |
-| [remove()](#API_remove)                 | Remove a remote device from the network.                                                  |
-| [ban()](#API_ban)                       | Ban a device from the network.                                                            |
-| [unban()](#API_unban)                   | Unban a device.                                                                           |
-| [ping()](#API_ping)                     | Ping a remote device.                                                                     |
-| [maintain()](#API_maintain)             | Maintain the machine network.                                                             |
-
-### Remote Device and Gadget Operations
-
-| API                                     | Description                                                                               |
-|-----------------------------------------|-------------------------------------------------------------------------------------------|
-| [Device Class](https://github.com/freebirdjs/freebird-base/wiki/Device-Class)     | Remote device operation.                                                                  |
-| [Gadget Class](https://github.com/freebirdjs/freebird-base/wiki/Gadget-Class)     | Remote gadget operation.                                                                  |
-  
 </br>
 
+**Constructor**
+* [new Freebird()](#API_Freebird) &nbsp;&nbsp; Create a server instance of the Freebird class.
+
+**Basic Methods**
+* [findById()](#API_findById) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Find a netcore by name, or find a device/gadget by id.
+* [findByNet()](#API_findByNet) &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Find a netcore, a device, or a gadget by network parameters.
+* [filter()](#API_filter) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Returns an array of netcores, devices, or gadgets you finding for.
+* [addTransport()](#API_addTransport) &nbsp;&nbsp; Add a transportation of RPC messaging to freebird.
+
+**Network Management**
+* [start()](#API_start) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Start the freebird server.
+* [stop()](#API_stop) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Stop the freebird server.
+* [reset()](#API_reset) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Reset the freebird server.
+* [permitJoin()](#API_permitJoin) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Let the freebird allow devices to join the network.
+* [remove()](#API_remove) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Remove a remote device from the network.
+* [ban()](#API_ban) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ban a device from the network.
+* [unban()](#API_unban) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Unban a device.
+* [ping()](#API_ping) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Ping a remote device.
+* [maintain()](#API_maintain) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Maintain the machine network.
+
+**Remote Device Operation**
+* [Device Class](https://github.com/freebirdjs/freebird-base/wiki/Device-Class)
+
+**Remote Gadget Operation**
+* [Gadget Class](https://github.com/freebirdjs/freebird-base/wiki/Gadget-Class)
+
+</br>
 
 
 <a name="API_Freebird"></a>
