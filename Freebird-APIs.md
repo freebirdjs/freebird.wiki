@@ -42,8 +42,8 @@ Create a server instance of the `Freebird` class. This document will use `freebi
 
 **Arguments:**  
 
-1. `netcores` (_Array_): An array of netcores to register to the freebird server, where each element in the array must be an instance of the `Netcore` class. Currently, there are netcores of **BLE**, **ZigBee**, **CoAP, **MQTT** provided by this project. In addition, you can create your own netcore to work with freebird.  
-2. `options` (_Object_): `options` is an optional configuration. This is reserved for future use.  
+1. `netcores` (_Array_): An array of netcores to register to the freebird server, where each element in the array must be an instance of the `Netcore` class. Currently, there are ready-made netcores of [BLE](https://github.com/freebirdjs/freebird-netcore-ble), [ZigBee](https://github.com/freebirdjs/freebird-netcore-zigbee), [CoAP](https://github.com/freebirdjs/freebird-netcore-coap), [MQTT](https://github.com/freebirdjs/freebird-netcore-mqtt) offered by this project. You can [create your own netcore](https://github.com/freebirdjs/freebird-base/wiki/Workflow) to work with freebird as well.  
+2. `options` (_Object_): An optional configuration. This is reserved for future use.  
 
 **Returns:**  
 
@@ -140,7 +140,7 @@ This method returns an array of netcores, devices, or gadgets which contains all
   
 **Arguments:**  
 
-1. `type` (_String_): Only accepts `'netcore'`, `'device'`, or 'gadget'` to find netcores, devices, or gadgets that meet the prediction, respectively.  
+1. `type` (_String_): Only accepts `'netcore'`, `'device'`, or `'gadget'` to find netcores, devices, or gadgets that meet the prediction, respectively.  
 2. `pred` (_Function_): `function (obj) {}`, the function invoked per iteration in a netcores, devices, or gadget collection.  
 
 **Returns:**  
@@ -170,7 +170,7 @@ freebird.filter('gadget', function (gad) {
 <br />
 ********************************************
 ### .addTransport(transp[, callback])
-Add a transportation of RPC messaging to freebird. Please refer to [freebird-transport](https://github.com/freebirdjs/freebird-transport) module for more details.  
+Add a transportation of RPC messaging to freebird. This project also provides the module [freebird-rpc](https://github.com/freebirdjs/freebird-rpc) (websocket-based) for remote client/server communication. The following example shows how to use it with freebird.  
   
 **Arguments:**  
 
@@ -251,7 +251,7 @@ Reset the freebird server.
 **Arguments:**  
 
 1. `mode` (_Number_): `0` for a soft reset and `1` for a hard reset.  
-2. `callback` (_Function_): `function (err) {}`. Get called after reset is applied. When freebird restarted, a `'ready'` event will be fired.  
+2. `callback` (_Function_): `function (err) {}`. Get called after reset is applied. When freebird has restarted again, a `'ready'` event will be fired.  
 
 **Returns:**  
 
