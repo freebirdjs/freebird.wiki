@@ -15,11 +15,11 @@
   * [Remote Device Operation](https://github.com/freebirdjs/freebird-base/wiki/Device-Class)
   * [Remote Gadget Operation](https://github.com/freebirdjs/freebird-base/wiki/Gadget-Class)
 - Events
-  * [System Ready and Error](https://github.com/freebirdjs/freebird/wiki/Freebird-Events)
-  * [Network Notifications](https://github.com/freebirdjs/freebird/wiki/Freebird-Events)
-  * [Device Notifications](https://github.com/freebirdjs/freebird/wiki/Freebird-Events)
-  * [Gadget Notifications](https://github.com/freebirdjs/freebird/wiki/Freebird-Events)
-  * [Banned Activities](https://github.com/freebirdjs/freebird/wiki/Freebird-Events)
+  * [System Ready and Error](https://github.com/freebirdjs/freebird/wiki/Freebird-Events#System_Notif)
+  * [Network Notifications](https://github.com/freebirdjs/freebird/wiki/Freebird-Events#Network_Notif)
+  * [Device Notifications](https://github.com/freebirdjs/freebird/wiki/Freebird-Events#Device_Notif)
+  * [Gadget Notifications](https://github.com/freebirdjs/freebird/wiki/Freebird-Events#Gadget_Notif)
+  * [Banned Activities](https://github.com/freebirdjs/freebird/wiki/Freebird-Events#Banned_Activities)
 
 **Advanced Topics**
 
