@@ -1,17 +1,17 @@
 </br>
 
-<a name="API_Constructor"></a>
+<a name="Constructor"></a>
 **Constructor**
 * [new Freebird()](#API_Freebird) &nbsp;&nbsp; Create a server instance of the Freebird class.
 
-<a name="API_BasicMethod"></a>
+<a name="BasicMethod"></a>
 **Basic Methods**
 * [findById()](#API_findById) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Find a netcore by name, or find a device/gadget by id.
 * [findByNet()](#API_findByNet) &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Find a netcore, a device, or a gadget by network parameters.
 * [filter()](#API_filter) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Returns an array of netcores, devices, or gadgets you finding for.
 * [addTransport()](#API_addTransport) &nbsp;&nbsp; Add a transportation of RPC messaging to freebird.
 
-<a name="API_NetworkMgmt"></a>
+<a name="NetworkMgmt"></a>
 **Network Management**
 * [start()](#API_start) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Start the freebird server.
 * [stop()](#API_stop) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Stop the freebird server.
