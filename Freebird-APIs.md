@@ -10,7 +10,7 @@ This is the API document for freebird
 | [new Freebird()](#API_getName)          | Create a server instance of the Freebird class.                                           |
 | [findById()](#API_isEnabled)            | Find a netcore by name, or find a device/gadget by id.                                    |
 | [findByNet()](#API_isRegistered)        | Find a netcore, a device, or a gadget by network parameters.                              |
-| [filter()](#API_isJoinable)             | This method returns an array of netcores, devices, or gadgets you finding for.            |
+| [filter()](#API_isJoinable)             | Returns an array of netcores, devices, or gadgets you finding for.            |
 | [addTransport()](#API_enable)           | Add a transportation of RPC messaging to freebird.                                        |
 | [start()](#API_start)                   | Start the freebird server.                                                                |
 | [stop()](#API_stop)                     | Stop the freebird server.                                                                 |
