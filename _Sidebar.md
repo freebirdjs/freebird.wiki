@@ -8,9 +8,9 @@
 
 **APIs**
 
-* [Constructor]
-* [Basic Methods]
-* [Network Management]
+* [Constructor]()
+* [Basic Methods]()
+* [Network Management]()
 * [Remote Device Operation](https://github.com/freebirdjs/freebird-base/wiki/Device-Class)
 * [Remote Gadget Operation](https://github.com/freebirdjs/freebird-base/wiki/Gadget-Class)
 
