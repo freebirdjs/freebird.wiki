@@ -218,7 +218,7 @@ freebird.on('devIncoming', function (msg) {
 <br />
 ********************************************
 ### Event: 'devReporting'
-Emitted when a report message of certain attribute(s) on a device is coming. `data` property is partial changes of [devAttrsObj](#devAttrsObj)
+Emitted when a report message of certain attribute(s) on a device is coming. `data` property is partial changes of [devAttrsObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#devattrsobj-attributes-on-the-remote-device)
   
 **Listener:** `function (msg) {}`
 
@@ -237,7 +237,7 @@ freebird.on('devReporting', function (msg) {
 <br />
 ********************************************
 ### Event: 'devNetChanged'
-Emitted when network information of a device has changed. `data` property is partial changes of [netInfoObj](#netInfoObj), _data property is the old [netInfoObj](#netInfoObj) value that before changed.
+Emitted when network information of a device has changed. `data` property is partial changes of [netInfoObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#netinfoobj-network-information), _data property is the old [netInfoObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#netinfoobj-network-information) value that before changed.
   
 **Listener:** `function (msg) {}`
 
@@ -275,7 +275,7 @@ freebird.on('devStatusChanged', function (msg) {
 <br />
 ********************************************
 ### Event: 'devPropsChanged'
-Emitted when meta-property(ies) of a device has changed. `data` property is partial changes of [devPropsObj](#netInfoObj), _data property is the old [devPropsObj](#netInfoObj) value that before changed.
+Emitted when meta-property(ies) of a device has changed. `data` property is partial changes of [devPropsObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#devpropsobj-user-defined-properties-on-the-server-side-proxy-device), _data property is the old [devPropsObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#devpropsobj-user-defined-properties-on-the-server-side-proxy-device) value that before changed.
   
 **Listener:** `function (msg) {}`
 
@@ -294,7 +294,7 @@ freebird.on('devPropsChanged', function (msg) {
 <br />
 ********************************************
 ### Event: 'devAttrsChanged'
-Emitted when attribute(s) on a device has changed. `data` property is partial changes of [devAttrsObj](#devAttrsObj), _data property is the old [devAttrsObj](#devAttrsObj) value that before changed.
+Emitted when attribute(s) on a device has changed. `data` property is partial changes of [devAttrsObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#devattrsobj-attributes-on-the-remote-device), _data property is the old [devAttrsObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#devattrsobj-attributes-on-the-remote-device) value that before changed.
   
 **Listener:** `function (msg) {}`
 
@@ -351,7 +351,7 @@ freebird.on('gadLeaving', function (msg) {
 <br />
 ********************************************
 ### Event: 'gadReporting'
-Emitted when a report message of certain attribute(s) on a gadget is coming. `data` property is partial changes of [gadAttrsObj](#gadAttrsObj).
+Emitted when a report message of certain attribute(s) on a gadget is coming. `data` property is partial changes of [gadAttrsObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#gadattrsobj-attributes-on-the-remote-gadget).
   
 **Listener:** `function (msg) {}`
 
@@ -370,7 +370,7 @@ freebird.on('gadReporting', function (msg) {
 <br />
 ********************************************
 ### Event: 'gadPanelChanged'
-Emitted when panel information of a gadget has changed. `data` property is partial changes of [panelInfoObj](#panelInfoObj), _data property is the old [panelInfoObj](#panelInfoObj) value that before changed.
+Emitted when panel information of a gadget has changed. `data` property is partial changes of [panelInfoObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#panelinfoobj-panel-information), _data property is the old [panelInfoObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#panelinfoobj-panel-information) value that before changed.
   
 **Listener:** `function (msg) {}`
 
@@ -389,7 +389,7 @@ freebird.on('gadPanelChanged', function (msg) {
 <br />
 ********************************************
 ### Event: 'gadPropsChanged'
-Emitted when meta-property(ies) of a gadget has changed. `data` property is partial changes of [gadPropsObj](#gadPropsObj), _data property is the old [gadPropsObj](#gadPropsObj) value that before changed.
+Emitted when meta-property(ies) of a gadget has changed. `data` property is partial changes of [gadPropsObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#gadpropsobj-user-defined-properties-on-the-server-side-proxy-gadget), _data property is the old [gadPropsObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#gadpropsobj-user-defined-properties-on-the-server-side-proxy-gadget) value that before changed.
   
 **Listener:** `function (msg) {}`
 
@@ -408,7 +408,7 @@ freebird.on('gadPropsChanged', function (msg) {
 <br />
 ********************************************
 ### Event: 'gadAttrsChanged'
-Emitted when attribue(s) on a gadget has changed. `data` property is partial changes of [gadAttrsObj](#gadAttrsObj), _data property is the old [gadAttrsObj](#gadAttrsObj) value that before changed.
+Emitted when attribue(s) on a gadget has changed. `data` property is partial changes of [gadAttrsObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#gadattrsobj-attributes-on-the-remote-gadget), _data property is the old [gadAttrsObj](https://github.com/freebirdjs/freebird-base/wiki/Data-Object-Formats#gadattrsobj-attributes-on-the-remote-gadget) value that before changed.
   
 **Listener:** `function (msg) {}`
 
