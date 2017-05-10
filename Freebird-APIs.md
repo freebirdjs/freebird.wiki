@@ -1,8 +1,7 @@
 
 This is the API document for freebird 
 
-## Freebird APIs
-  
+ 
 ### Network Management
 
 | API                                     | Description                                                                               |
