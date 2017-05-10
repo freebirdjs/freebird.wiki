@@ -28,7 +28,7 @@
 * ['gadIncoming'](#EVT_gadIncoming) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a new gadget is incoming.
 * ['gadLeaving'](#EVT_gadLeaving) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a gadget is leaving.
 * ['gadReporting'](#EVT_gadReporting) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when a report message of gadget attribute(s) is coming. 
-* ['gadPanelChanged'](#EVT_pgadPanelChanged) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when panel information of a gadget has changed. 
+* ['gadPanelChanged'](#EVT_gadPanelChanged) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when panel information of a gadget has changed. 
 * ['gadPropsChanged'](#EVT_gadPropsChanged) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when meta-property(ies) of a gadget has changed. 
 * ['gadAttrsChanged'](#EVT_gadAttrsChanged) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emitted when attribue(s) on a gadget has changed. 
 
@@ -428,7 +428,7 @@ freebird.on('gadAttrsChanged', function (msg) {
 ********************************************
 ### Event: 'bannedDevIncoming'
 Emitted when a banned device is trying to join the network.
-  
+
 **Listener:** `function (msg) {}`
 
 ```js
@@ -439,29 +439,66 @@ freebird.on('bannedDevIncoming', function (msg) {
 
 **Listener Arguments:**
 
-1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0', id: 5, data: delta }`
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c' }`
 
 
 
+<a name="EVT_bannedDevReporting"></a>
+<br />
+********************************************
+### Event: 'bannedDevReporting'
+Emitted when a banned device is trying to report its attributes.
+  
+**Listener:** `function (msg) {}`
 
- 
+```js
+freebird.on('bannedDevReporting', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c' }`
 
 
-* Event: 'bannedDevIncoming'
-    - 
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c' }`
+<a name="EVT_bannedGadIncoming"></a>
+<br />
+********************************************
+### Event: 'bannedGadIncoming'
+Emitted when a banned gadget is trying to join the network.
+  
+**Listener:** `function (msg) {}`
 
-* Event: 'bannedDevReporting'
-    - Emitted when a banned device is trying to report its attributes
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c' }`
+```js
+freebird.on('bannedGadIncoming', function (msg) {
+    // ...
+});
+```
 
-* Event: 'bannedGadIncoming'  
-    - Emitted when a banned gadget is trying to join the network  
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0' }`  
+**Listener Arguments:**
 
-* Event: 'bannedGadReporting'  
-    - Emitted when a banned gadget is trying to report its attributes
-    - msg: `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0' }`
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0' }`
+
+
+<a name="EVT_bannedGadReporting"></a>
+<br />
+********************************************
+### Event: 'bannedGadReporting'
+Emitted when a banned gadget is trying to report its attributes.
+  
+**Listener:** `function (msg) {}`
+
+```js
+freebird.on('bannedGadReporting', function (msg) {
+    // ...
+});
+```
+
+**Listener Arguments:**
+
+1. `msg` (_Object_): `{ ncName: 'mqtt-core', permAddr: '00:0c:29:ff:ed:7c', auxId: 'magnetometer/0' }`
+
 
 <br />
   
