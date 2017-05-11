@@ -1,8 +1,3 @@
-Welcome to the freebird wiki!
-
-<a name="Overiew"></a>
-## Overview
-
 <br />
 
 ### What is freebird?
