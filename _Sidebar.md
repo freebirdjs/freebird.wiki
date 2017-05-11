@@ -23,9 +23,8 @@
 
 **Advanced Topics**
 
-* [Remote process communication (RPC)]()[TBD]
-* [How to add a transport for RPC]()[TBD]
-* [How to add a plugin]()[TBD]
+* [Remote process comm (RPC)]()[TBD]
+* [How to add a plugin]() [TBD]
 
 **Appendix**
 
