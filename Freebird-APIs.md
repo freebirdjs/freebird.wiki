@@ -170,7 +170,7 @@ freebird.filter('gadget', function (gad) {
 <br />
 ********************************************
 ### .addTransport(transp[, callback])
-Add a transportation of RPC messaging to freebird. This project also provides the module [freebird-rpc](https://github.com/freebirdjs/freebird-rpc) (websocket-based) for remote client/server communication. The following example shows how to use it with freebird.  
+Add a transportation of RPC messaging to freebird. This project also provides a ready-made websocket transportation [freebird-rpc](https://github.com/freebirdjs/freebird-rpc) for remote client/server communication. The following example shows how to use it with freebird.  
   
 **Arguments:**  
 
