@@ -23,7 +23,7 @@
 
 **Advanced Topics**
 
-* [Remote process comm (RPC)]()[TBD]
+* [Remote process comm. (RPC)]()[TBD]
 * [How to add a plugin]() [TBD]
 
 **Appendix**
