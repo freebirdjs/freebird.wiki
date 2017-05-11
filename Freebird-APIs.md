@@ -184,9 +184,19 @@ Add a transportation of RPC messaging to freebird. This project also provides th
 **Examples:**  
   
 ```js
-var fbirdRPC = require('freebird-rpc');
+var fbRpc = require('freebird-rpc'),
+    http = require('http'),
+    httpServer,
+    rpcServer;
 
-freebird.addTransport(fbirdRPC, function (err) {
+// create the websocket server
+httpServer = http.createServer();
+httpServer.listen(3000);
+
+rpcServer = fbRpc.createServer(httpServer);
+
+// register it to freebird
+freebird.addTransport(rpcServer, function (err) {
     if (err)
         console.log(err);
 });
