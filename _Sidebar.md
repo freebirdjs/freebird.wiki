@@ -23,7 +23,7 @@
 
 **Advanced Topics**
 
-* [Remote process comm. (RPC)](https://github.com/freebirdjs/freebird/wiki/Remote-Process-Communication)
+* [Remote Process Comm. (RPC)](https://github.com/freebirdjs/freebird/wiki/Remote-Process-Communication)
 * [How to add a plugin]() [TBD]
 
 **Appendix**
