@@ -1,20 +1,23 @@
 <br />
 
-### What is freebird?
+<img src="https://lh6.googleusercontent.com/GyhaSDdTMgS_jZiuF3q6MHazgAopUhqfF1eipf8KN5YFmOiFkJelAloSmgK4n215sS5x9vmmgOv4_w=w1679-h871" align="right" height="96" width="96" />
+  
+## What is freebird?
 
-**freebird-base** includes base classes of Netcore, Device, and Gadget that are used in the [freebird](https://github.com/freebirdjs/freebird) IoT network and application framework. These classes are abstractions of the network controller, network device, and real appliance, respectively.  
+freebird is a Node.js IoT framework for creating a heterogeneous machine network. 
 
-* **Netcore** is a network controller responsible for message transportation and network management. For example, a zigbee coordinator.
-* **Device** is a wired/wireless machine in the network. For example, a zigbee end-device, a BLE peripheral, a MQTT client, or a CoAP server(LWM2M client).
-* **Gadget** represents something specific and functional in our life. For example, a temperature sensor, a light switch, or a barometer.
   
 <br />
 
 <a name="Features"></a>
-### Features
+## Features
 
-* dddd
-* ddd
+* Manages multi/cross protocols with a single unified interface.
+* Supports BLE, ZigBee, CoAP, and MQTT machine networks. (LoRa is coming soon.)
+* Supports proprietary protocols.
+* Uses _Netcore_, _Device_, and _Gadget_ classes to model the real-world machine networks.
+* Application data model based on the concept of Smart Object ([IPSO](https://www.ipso-alliance.org/ipso-community/resources/smart-objects-interoperability/)).
+* Based-on Node.js. This brings possibilities for IoT/WoT applications.  
   
 <br />
 
