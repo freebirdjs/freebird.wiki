@@ -30,4 +30,28 @@ freebird is a Node.js IoT framework for creating a heterogeneous machine network
 <br />
 ## Usage
 
-usage
+
+```js
+var Freebird = require('freebird'),
+    bleCore = require('freebird-netcore-ble'),
+    mqttCore = require('freebird-netcore-mqtt'),
+    coapCore = require('freebird-netcore-coap'),
+    zigbeeCore = require('freebird-netcore-zigbee');
+
+var freebird = new Freebird([ bleCore, mqttCore, coapCore, zigbeeCore ]);
+
+freebird.start(function (err) {
+    console.log('Server started');
+});
+
+freebird.on('ready', function () {
+    
+});
+
+freebird.on('devIncoming', function (dev) {
+    
+});
+
+freebird.on('gadIncoming', function (gad) {
+    
+});
