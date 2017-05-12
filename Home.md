@@ -30,7 +30,9 @@ freebird is a Node.js IoT framework for creating a heterogeneous machine network
 <br />
 ## Usage
 
-To use the freebird, just new an instance of Freebird class with various netcores for different protocols. If you like a RPC channel for your apps to communicate with freebird, you can use the [freebird-rpc](https://github.com/freebirdjs/freebird-rpc) to establish a real-time and bi-directional channel to meet your need.
+To use the freebird, just new an instance of Freebird class with various netcores for different protocols.  
+  
+If you like a RPC channel for your apps to communicate with freebird, you can use the [freebird-rpc](https://github.com/freebirdjs/freebird-rpc) to establish a real-time and bidirectional channel to meet your needs.
 
 
 ```js
@@ -49,14 +51,14 @@ var fbRpc = require('freebird-rpc'),
 // Create a freebird server that manages BLE, MQTT, CoAP, and ZigBee machines
 var freebird = new Freebird([ bleCore, mqttCore, coapCore, zigbeeCore ]);
 
-// websoeckt RPC channel for real-time IoT apps
+// websocket RPC channel for real-time IoT apps
 freebird.addTransport(rpcServer);
 
 // start the server
 freebird.start(function (err) {
     console.log('Server started');
 
-    // Allow remote machines join the network within 180 secs
+    // Allow remote machines to join the network within 180 secs
     freebird.permitJoin(180);
 });
 
