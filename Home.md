@@ -30,28 +30,50 @@ freebird is a Node.js IoT framework for creating a heterogeneous machine network
 <br />
 ## Usage
 
+To use the freebird, just new an instance of Freebird class with various netcores for different protocols. If you like a RPC channel for your apps to communicate with freebird, you can use the [freebird-rpc](https://github.com/freebirdjs/freebird-rpc) to establish a real-time and bi-directional channel to meet your need.
+
 
 ```js
 var Freebird = require('freebird'),
-    bleCore = require('freebird-netcore-ble'),
-    mqttCore = require('freebird-netcore-mqtt'),
-    coapCore = require('freebird-netcore-coap'),
-    zigbeeCore = require('freebird-netcore-zigbee');
+    bleCore = require('freebird-netcore-ble')('noble'),
+    mqttCore = require('freebird-netcore-mqtt')(),
+    coapCore = require('freebird-netcore-coap')(),
+    zigbeeCore = require('freebird-netcore-zigbee')('dev/ttyACM0');
 
+var fbRpc = require('freebird-rpc'),
+    http = require('http'),
+    rpcServer = fbRpc.createServer(
+        http.createServer().listen(3000)
+    );
+
+// Create a freebird server that manages BLE, MQTT, CoAP, and ZigBee machines
 var freebird = new Freebird([ bleCore, mqttCore, coapCore, zigbeeCore ]);
 
+// websoeckt RPC channel for real-time IoT apps
+freebird.addTransport(rpcServer);
+
+// start the server
 freebird.start(function (err) {
     console.log('Server started');
+
+    // Allow remote machines join the network within 180 secs
+    freebird.permitJoin(180);
 });
 
 freebird.on('ready', function () {
-    
+    // ...
 });
 
 freebird.on('devIncoming', function (dev) {
-    
+    // ...
 });
 
 freebird.on('gadIncoming', function (gad) {
-    
+    // ...
 });
+```
+
+<br />
+  
+<br />
+  
