@@ -2,9 +2,10 @@
 
 **Overview**
 
-* [What is freebird?]()[TBD]
-* [Features]()[TBD]
-* [Installation]()
+* [What is freebird?](https://github.com/freebirdjs/freebird/wiki#WhatIsFreebird)
+* [Features](https://github.com/freebirdjs/freebird/wiki#Features)
+* [Installation](https://github.com/freebirdjs/freebird/wiki#Installation)
+* [Usage](https://github.com/freebirdjs/freebird/wiki#Usage)
 
 **APIs & Events**
 
