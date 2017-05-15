@@ -1,6 +1,6 @@
 <br />
 
-<img src="https://lh6.googleusercontent.com/GyhaSDdTMgS_jZiuF3q6MHazgAopUhqfF1eipf8KN5YFmOiFkJelAloSmgK4n215sS5x9vmmgOv4_w=w1679-h871" align="right" height="96" width="96" />
+<img src="https://raw.githubusercontent.com/freebirdjs/documents/master/media/freebird_logo.png" align="right" height="96" width="96" />
   
 <a name="WhatIsFreebird"></a>
 ## What is freebird?
@@ -19,7 +19,7 @@ freebird is a Node.js IoT framework for creating a heterogeneous machine network
 * Application data model based on the concept of Smart Object ([IPSO](https://www.ipso-alliance.org/ipso-community/resources/smart-objects-interoperability/)).
 * Based-on Node.js. This brings possibilities for IoT/WoT applications.  
   
-<img src="https://lh3.googleusercontent.com/H7UUSZsFv72wdOEsJkOemtdcA_j3CQPbe1DPeKVvLE67vAwluRE9OXiCX7Cd8pGjr0Nq7zseejbQfQ=w1919-h900-rw" align="center" />
+<img src="https://raw.githubusercontent.com/freebirdjs/documents/master/media/freebird_arch.png" align="center" width=85% />
 
 
 <a name="Installation"></a>
